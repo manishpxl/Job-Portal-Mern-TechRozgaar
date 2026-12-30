@@ -96,8 +96,8 @@ TechRozgaar aims to simplify technical hiring by building an intelligent ecosyst
 ### Installation
 
 ```bash
-git clone https://github.com/yourusername/techrozgaar.git
-cd techrozgaar
+git clone https://github.com/manishpxl/Job-Portal-Mern-TechRozgaar.git
+cd Job-Portal-Mern-TechRozgaar
 ```
 
 Install dependencies:
@@ -127,14 +127,13 @@ PORT=5000
 
 ### Run Project
 
-Start backend:
+Start the backend in the terminal where you installed the server dependencies. You should already be in `server/`.
 
 ```bash
-cd server
-npm run dev
+npm run server
 ```
 
-Start frontend:
+Open a second terminal at the repository root for the frontend.
 
 ```bash
 cd client
